@@ -1,0 +1,7 @@
+datos/usuarios.local.json
+node_modules/
+.env
+node_modules/
+web/dist/
+datos/local/
+*.tmp

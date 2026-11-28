@@ -1,0 +1,4 @@
+# API local
+Autenticación por cookie HttpOnly. POST login/register con {"email":"cliente@example.org","password":"contraseña elegida"}; POST logout. Las consultas requieren sesión; las mutaciones requieren administrador. Selección por ?escenario=base.
+
+GET escenario: fuentes, barrios, conexiones, cisternas. GET barrios: [{id,demandaLitrosDia,asignado,deficit,cobertura,estado}]. GET state: escenario, solicitudes, cola, cisternas, historial, red, role. GET historial y solicitudes: arreglos. POST calcular: {flujoMaximoLitrosDia,oferta,demanda,deficit,flujosPorBarrio,saturadas}. POST simular: {"fuente":"F1"} o {"origen":"F1","destino":"B1"}; devuelve antes, despues y escenario. PATCH demanda/B1: {"demandaLitrosDia":4500}. POST planificar y cancelar: {}; POST confirmar: {"id":1}; POST escenarios: {"id":"alternativo"}. Respuestas JSON; 200/201 éxito, 400 validación, 401 sesión, 403 permisos, 404 recurso.

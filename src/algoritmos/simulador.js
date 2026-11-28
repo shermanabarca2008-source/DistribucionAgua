@@ -1,0 +1,3 @@
+const {analizar}=require('./resultados');
+// Simulación aislada: nunca cambia el escenario activo.
+function simular(base,op){const copia=structuredClone(base);let aristas;if(op.fuente)aristas=copia.conexiones.filter(a=>a.origen===op.fuente||a.destino===op.fuente);else aristas=copia.conexiones.filter(a=>a.origen===op.origen&&a.destino===op.destino);if(!aristas.length||op.fuente&&!copia.fuentes.some(f=>f.id===op.fuente))throw Error('Fuente o tramo inexistente');for(const a of aristas)a.capacidadLitrosDia=0;return {antes:analizar(base),despues:analizar(copia),escenario:copia};}module.exports={simular};

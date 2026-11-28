@@ -1,0 +1,3 @@
+{"id": "B1", "nombre": "Barrio A (simulado)", "demandaLitrosDia": 4500}
+{"id": "B2", "nombre": "Barrio B (simulado)", "demandaLitrosDia": 5500}
+{"id": "B3", "nombre": "Barrio C (simulado, desconectado)", "demandaLitrosDia": 3000}

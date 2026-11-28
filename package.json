@@ -1,0 +1,27 @@
+{
+  "name": "agua-loja-estructuras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ejemplos de estructuras de datos para distribución de agua mediante cisternas en Loja",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test",
+    "server": "node server/app.js",
+    "web": "npm run build && npm run server",
+    "build": "vite build web",
+    "dev": "vite web"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

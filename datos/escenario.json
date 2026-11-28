@@ -1,0 +1,97 @@
+{
+  "cisternas": [
+    {
+      "placa": "LAA-101",
+      "capacidadLitros": 4000,
+      "viajesMaximosDia": 2,
+      "disponible": true
+    },
+    {
+      "placa": "LAA-102",
+      "capacidadLitros": 3000,
+      "viajesMaximosDia": 2,
+      "disponible": true
+    }
+  ],
+  "barrios": [
+    {
+      "id": "B1",
+      "nombre": "Barrio A (simulado)",
+      "demandaLitrosDia": 4500,
+      "coords": [
+        -3.985,
+        -79.205
+      ]
+    },
+    {
+      "id": "B2",
+      "nombre": "Barrio B (simulado)",
+      "demandaLitrosDia": 5500,
+      "coords": [
+        -4.006,
+        -79.202
+      ]
+    },
+    {
+      "id": "B3",
+      "nombre": "Barrio C (simulado, desconectado)",
+      "demandaLitrosDia": 3000,
+      "coords": [
+        -3.995,
+        -79.19
+      ]
+    }
+  ],
+  "conexiones": [
+    {
+      "origen": "S",
+      "destino": "F1",
+      "capacidadLitrosDia": 7000
+    },
+    {
+      "origen": "S",
+      "destino": "F2",
+      "capacidadLitrosDia": 5000
+    },
+    {
+      "origen": "F1",
+      "destino": "B1",
+      "capacidadLitrosDia": 4000
+    },
+    {
+      "origen": "F1",
+      "destino": "B2",
+      "capacidadLitrosDia": 3000
+    },
+    {
+      "origen": "F2",
+      "destino": "B1",
+      "capacidadLitrosDia": 500
+    },
+    {
+      "origen": "F2",
+      "destino": "B2",
+      "capacidadLitrosDia": 2500
+    }
+  ],
+  "id": "base",
+  "unidad": "L/día",
+  "fuentes": [
+    {
+      "id": "F1",
+      "nombre": "Fuente 1",
+      "coords": [
+        -3.98,
+        -79.21
+      ]
+    },
+    {
+      "id": "F2",
+      "nombre": "Fuente 2",
+      "coords": [
+        -4.01,
+        -79.21
+      ]
+    }
+  ]
+}
